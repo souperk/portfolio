@@ -1,7 +1,7 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons"
 
-import avatarJpg from "/avatar.jpg"
+import avatarImage from "/avatar.png"
 
 import "./Introduction.css"
 
@@ -16,7 +16,7 @@ export function Introduction() {
             </div>
             <img
                 className="introduction__avatar"
-                src={avatarJpg} alt="Avatar Picture"
+                src={avatarImage} alt="Avatar Picture"
             />
             <div className="introduction__links">
                 <a

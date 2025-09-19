@@ -2,6 +2,35 @@ import { Experience } from "./Experience.ts"
 
 const Experiences: Experience[] = [
     {
+        slug: "plum",
+        position: "Software Engineer",
+        company: "Plum",
+        companyLogo: "/icons/logo-plum.svg",
+        start: "Nov 2024",
+        end: "Present",
+        duration: "1 year",
+        location: "Athens (Hybrid)",
+        jobType: "Full-time",
+        description: "",
+        responsibilities: [
+            "Led a cross-functional working group improving database performance, delivering measurable reductions in query latency and load.",
+            "Drove growth engineering initiatives for referrals and onboarding, building data pipelines, instrumentation, and experiments to enable data‑driven decisions.",
+            "Contributed to company-wide Kotlin adoption, creating guidelines, templates, and migration support.",
+            "Authored technical design documents and architecture decision records to align stakeholders and de-risk delivery.",
+            "Initiated and ran a knowledge-sharing program on SQLAlchemy best practices, raising code quality and consistency.",
+            "Mentored engineers and conducted technical interviews, improving hiring quality and team onboarding.",
+            "Collaborated closely with PMs and Designers to scope, plan, and deliver features end-to-end."
+        ],
+        tags: [
+            "python", "flask", "sqlalchemy", "celery",
+            "kotlin",
+            "k8s", "docker", "helm",
+            "postgresql", "rabbitmq",
+            "git"
+        ],
+
+    },
+    {
         slug: "forallsecure",
         position: "Software Engineer",
         company: "ForAllSecure",
