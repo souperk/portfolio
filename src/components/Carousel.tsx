@@ -46,17 +46,6 @@ export function Carousel({ children }: BoxProps) {
                         src={selectedItem.src}
                         alt={selectedItem.title}
                     />
-                    {/*<div className="carousel-modal__caption">*/}
-                    {/*    <button className="carousel-modal__caption-button">*/}
-                    {/*        <FontAwesomeIcon icon={faChevronLeft}/>*/}
-                    {/*    </button>*/}
-                    {/*    <div className="carousel-modal__description">*/}
-                    {/*        {selectedItem.description}*/}
-                    {/*    </div>*/}
-                    {/*    <button className="carousel-modal__caption-button">*/}
-                    {/*        <FontAwesomeIcon icon={faChevronRight}/>*/}
-                    {/*    </button>*/}
-                    {/*</div>*/}
                 </Modal>
             )}
         </CarouselContext.Provider>
