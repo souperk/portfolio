@@ -65,7 +65,7 @@ const Projects: Project[] = [
             { title: "User History", src: "/screenshots/going-merry-user-history.png", },
         ],
         features: [],
-        isFeatured: true,
+        isFeatured: false,
     },
     {
         slug: "pycharm-sqlalchemy-plugin",
@@ -89,9 +89,9 @@ const Projects: Project[] = [
         isFeatured: false,
     },
     {
-        slug: "tensorflow-demand-drive-execution",
-        title: "TensorFlow: Demand Drive Execution",
-        description: "Implemented a demand driven executor for TensorFlow as part of my undergraduate thesis.",
+        slug: "tensorflow-demand-driven-execution",
+        title: "TensorFlow: Demand-Driven Execution",
+        description: "Implemented a demand-driven executor for TensorFlow as part of my undergraduate thesis.",
         duration: "",
         tags: ["cpp", "python", "tensorflow"],
         screenshots: [],
