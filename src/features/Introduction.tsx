@@ -40,23 +40,15 @@ export function Introduction() {
                 </div>
                 <div className="introduction__description">
                     <p>
-                        With over <strong>8 years of professional experience</strong>, I have built a diverse
-                        skill set across a wide range of tools and technologies, focusing on full-stack application
-                        development for enterprise systems. My strengths center around a deep commitment to software
-                        development best practices, combined with both broad and specialized knowledge of the tools I use. I
-                        excel in adapting quickly to new challenges and environments, ensuring I deliver high-quality,
-                        scalable solutions that are built to last.
+                        With over <strong>8 years of experience</strong> in full-stack
+                        development, I specialize in building enterprise systems with
+                        Python, Kotlin, TypeScript, and PostgreSQL. I focus on clean architecture,
+                        strong testing practices, and infrastructure that scales.
                     </p>
                     <p>
-                        I thrive in fast-paced, <strong>agile environments</strong>, where the ability to quickly deliver
-                        new features and adapt to evolving requirements is key.
-                    </p>
-                    <p>
-                        Since 2021, I have embraced the <strong>Continuous Architecture</strong> approach,
-                        ensuring that software design is resilient, scalable, and adaptable to changing
-                        business needs. This method enables me to align architecture with evolving
-                        requirements and deliver long-term value, ensuring that my work supports future
-                        growth and innovation.
+                        I care deeply about code quality and team effectiveness — from
+                        authoring design documents and mentoring engineers to driving
+                        adoption of better tooling and practices across organizations.
                     </p>
                 </div>
             </div>

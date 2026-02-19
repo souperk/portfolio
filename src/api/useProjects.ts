@@ -6,7 +6,7 @@ const Projects: Project[] = [
         tags: ["python", "flask", "react", "chakra-ui", "postgresql",],
         duration: "2021 - Present",
         description: `
-            A personal productivity suite featuring an issues tracker, a calendar,
+            A personal productivity suite featuring an issue tracker, a calendar,
             and a journal.
         `,
         screenshots: [
@@ -102,8 +102,8 @@ const Projects: Project[] = [
         slug: "sigmod-2020",
         title: "SIGMOD 2020 Database Programming Contest",
         description: `
-            Represented UOA for the SIGMOD 2020 database programming contest, 
-            which required the implementation of an AI based entity resolution 
+            Represented the University of Athens for the SIGMOD 2020 database programming contest,
+            which required the implementation of an AI-based entity resolution 
             algorithm for unstructured online product data.
         `,
         duration: "",

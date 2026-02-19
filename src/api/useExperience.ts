@@ -8,7 +8,7 @@ const Experiences: Experience[] = [
         companyLogo: "/icons/logo-plum.svg",
         start: "Nov 2024",
         end: "Present",
-        duration: "1 year",
+        duration: "1 year 3 months",
         location: "Athens (Hybrid)",
         jobType: "Full-time",
         description: "",
