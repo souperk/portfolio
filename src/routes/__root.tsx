@@ -10,6 +10,7 @@ import {
   Scripts,
 } from "@tanstack/react-router"
 
+import { Footer } from "~/components/Footer.tsx"
 import { Navigation } from "~/components/Navigation.tsx"
 import appCss from "~/styles/app.css?url"
 
@@ -32,10 +33,11 @@ export const Route = createRootRoute({
 function RootComponent() {
   return (
     <RootDocument>
+      <Navigation />
       <div className="app-container">
-        <Navigation />
         <Outlet />
       </div>
+      <Footer />
     </RootDocument>
   )
 }
@@ -43,10 +45,11 @@ function RootComponent() {
 function NotFoundComponent() {
   return (
     <RootDocument>
+      <Navigation />
       <div className="app-container">
-        <Navigation />
         <div>Page Not Found</div>
       </div>
+      <Footer />
     </RootDocument>
   )
 }

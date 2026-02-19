@@ -2,7 +2,9 @@
     --color-body: #121212;
     --color-surface: black;
     --color-divider: rgba(255, 255, 255, 0.12);
-    --color-text: rgba(255, 255, 255, 0.87);
+    --color-text: rgba(255, 255, 255, 0.92);
+    --color-text-secondary: rgba(255, 255, 255, 0.60);
+    --color-primary-overlay: rgba(223, 0, 255, 0.12);
     --color-overlay: rgba(255, 255, 255, 0.3);
     --color-primary-100: #F5B3FF;
     --color-primary-200: #Ef80FF;
@@ -28,6 +30,7 @@
 body {
     margin: 0;
     display: flex;
+    flex-direction: column;
     min-width: 320px;
     min-height: 100vh;
 }
@@ -78,6 +81,8 @@ button:focus-visible {
         --color-surface: white;
         --color-divider: rgba(0, 0, 0, 0.12);
         --color-text: rgba(0, 0, 0, 0.87);
+        --color-text-secondary: rgba(0, 0, 0, 0.60);
+        --color-primary-overlay: rgba(186, 0, 213, 0.12);
         --color-overlay: rgba(0, 0, 0, 0.3);
         --color-primary-100: #FAEBFC;
         --color-primary-200: #E8AFF2;
@@ -90,17 +95,19 @@ button:focus-visible {
 .app-container {
     display: flex;
     flex-direction: column;
+    flex: 1;
     gap: 1rem;
 
-    padding: 0.5rem;
+    padding: 0 0.5rem 0.5rem;
 
     min-width: 320px;
     max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
 }
 
 @media (min-width: 800px) {
     .app-container {
-        padding: 1rem 2rem;
+        padding: 0 2rem 1rem;
     }
 }
