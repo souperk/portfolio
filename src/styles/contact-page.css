@@ -1,3 +1,9 @@
+.contact-page__intro {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    color: var(--color-text-secondary);
+}
+
 .contact-page__info {
     display: flex;
     flex-direction: column;

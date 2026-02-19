@@ -16,9 +16,8 @@ const Projects: Project[] = [
             {
                 title: "Issue Tracking",
                 description: `
-                    Easily set up a new project and bring your team on board by inviting 
-                    them to collaborate. Keep everyone aligned by managing tasks, tracking issues, 
-                    and monitoring progress, all within a shared workspace.                
+                    Set up projects and invite collaborators. Manage tasks, track issues,
+                    and monitor progress within a shared workspace.
                 `,
                 screenshots: [
                     { title: "Project List", src: "/screenshots/loryth-project-list.png", },
@@ -28,9 +27,8 @@ const Projects: Project[] = [
             {
                 title: "Drive",
                 description: `
-                    Organize and store your project files securely with an integrated filesystem 
-                    drive. Upload, manage, and share documents, code, and other resources within
-                    your team.
+                    An integrated filesystem for organizing and storing project files.
+                    Upload, manage, and share documents and resources with collaborators.
                 `,
                 screenshots: [
                     { title: "Drive (grid)", src: "/screenshots/loryth-drive-grid.png", },
@@ -40,11 +38,9 @@ const Projects: Project[] = [
             {
                 title: "Time Tracking",
                 description: `
-                    Track your time effortlessly by logging hours into customizable categories 
-                    that suit your workflow. Get detailed insights with built-in analytics to 
-                    understand how time is spent across different tasks and projects. Use this 
-                    data to boost productivity, manage resources more effectively, and make 
-                    informed decisions to keep your projects on schedule.
+                    Log hours into customizable categories and gain insights through
+                    built-in analytics. Understand time allocation across tasks and
+                    projects to support resource planning and scheduling decisions.
                 `,
                 screenshots: [],
             },
@@ -91,8 +87,8 @@ const Projects: Project[] = [
     {
         slug: "tensorflow-demand-driven-execution",
         title: "TensorFlow: Demand-Driven Execution",
-        description: "Implemented a demand-driven executor for TensorFlow as part of my undergraduate thesis.",
-        duration: "",
+        description: "A demand-driven executor for TensorFlow, developed as an undergraduate thesis project.",
+        duration: "2017",
         tags: ["cpp", "python", "tensorflow"],
         screenshots: [],
         features: [],
@@ -106,7 +102,7 @@ const Projects: Project[] = [
             which required the implementation of an AI-based entity resolution 
             algorithm for unstructured online product data.
         `,
-        duration: "",
+        duration: "2020",
         tags: ["python", "tensorflow"],
         screenshots: [],
         features: [],

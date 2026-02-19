@@ -15,8 +15,13 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   return (
     <div className="contact-page">
+      <h1>Get in Touch</h1>
+      <p className="contact-page__intro">
+        Interested in working together or have a question? Feel free to
+        reach out through any of the channels below.
+      </p>
       <div className="contact-page__info">
-        <h2>Information</h2>
+        <h2>Contact Details</h2>
         <a
           className="contact-info contact-info--link"
           href="mailto:kalexopoulos@protonmail.com"
