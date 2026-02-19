@@ -3,7 +3,6 @@ import { faLinkedin, faGithub } from "@fortawesome/free-brands-svg-icons"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
   faEnvelope,
-  faPhone,
   faMapLocation,
 } from "@fortawesome/free-solid-svg-icons"
 
@@ -27,14 +26,6 @@ function ContactPage() {
           <span className="contact-info__text">
             kalexopoulos@protonmail.com
           </span>
-        </a>
-        <a
-          className="contact-info contact-info--link"
-          href="tel:+306946501050"
-          target="_blank"
-        >
-          <FontAwesomeIcon className="contact-info__icon" icon={faPhone} />
-          <span className="contact-info__text">+306946501050</span>
         </a>
         <div className="contact-info">
           <FontAwesomeIcon

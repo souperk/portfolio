@@ -71,7 +71,7 @@ const Projects: Project[] = [
         slug: "pycharm-sqlalchemy-plugin",
         title: "PyCharm SQLAlchemy Plugin",
         description: `A plugin for the PyCharm IDE that provides typing support for
-        python's popular ORM library SQLAlchemy.`,
+        Python's popular ORM library SQLAlchemy.`,
         duration: "Mar 2024 (1 month)",
         githubUrl: "https://github.com/souperk/pycharm-sqlalchemy-plugin",
         tags: ["kotlin", "pycharm"],

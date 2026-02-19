@@ -42,13 +42,12 @@ const Experiences: Experience[] = [
         jobType: "Full-time",
         description: "",
         responsibilities: [
-            "Developed software as a member of an agile team, participating in scrum processes, bug triaging, and requirement setting.",
             "Participated in operations rotation, responding to incidents promptly and effectively.",
             "Modernized the web development stack using React and Chakra UI.",
             "Researched the applications of Multi-Armed Bandit (MAB) scheduling for black-box fuzzing.",
             "Took ownership of the job scheduling component, utilizing Python, Celery, and RabbitMQ.",
             "Implemented automated performance benchmarking using Python and Jenkins.",
-            "Integrated over 500 open-source projects to mayhem’s grey-box fuzzing solution.",
+            "Integrated over 500 open-source projects into Mayhem’s grey-box fuzzing solution.",
             "Maintained and hardened third-party dependencies (RabbitMQ, PostgreSQL) in accordance with\nGameWarden’s cybersecurity guidelines.",
         ],
         tags: [
@@ -71,7 +70,6 @@ const Experiences: Experience[] = [
         jobType: "Full-time",
         description: "",
         responsibilities: [
-            "Developed software as a member of an agile team, participating in scrum processes, bug triaging, and requirement setting.",
             "Designed and implemented authentication service integrations (Python, Django).",
             "Developed and implemented service health monitoring solutions using Python and Prometheus.",
             "Ensured compliance with regional online betting regulations.",
@@ -90,7 +88,6 @@ const Experiences: Experience[] = [
         jobType: "Full-time",
         description: "",
         responsibilities: [
-            "Developed software as part of an agile team, participating in scrum processes, bug triaging, and requirement setting.",
             "Refactored two projects from a monolithic architecture to a RESTful architecture.",
             "Led the engineering effort to improve application performance in preparation for the merger of three major customers (C#, EntityFramework, SQL).",
             "Modernized web interfaces by migrating from AngularJS to Angular and TypeScript, implementing best practices for responsiveness and accessibility.",
