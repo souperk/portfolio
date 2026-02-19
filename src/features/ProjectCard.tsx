@@ -1,7 +1,7 @@
 import { faGithub } from "@fortawesome/free-brands-svg-icons/faGithub"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
-import { Link } from "wouter"
+import { Link } from "@tanstack/react-router"
 import { Project } from "../api/Project.ts"
 import { Card, CardContent } from "../components/Card.tsx"
 

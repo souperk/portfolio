@@ -1,18 +1,21 @@
-FROM node:20-alpine AS npm-build
+FROM node:22-alpine AS build
 
 WORKDIR /app
 
-COPY package.json package.json
-COPY package-lock.json package-lock.json
-RUN set -xe && npm ci
+COPY package.json package-lock.json ./
+RUN npm ci
 
 COPY . .
-RUN set -xe && npm run build
+RUN npm run build
 
-FROM nginx:1.25.0-alpine AS release
-ENV NODE_ENV production
+FROM node:22-alpine AS release
 
-COPY --from=npm-build /app/dist /usr/share/nginx/html
-COPY nginx/ /etc/nginx/templates
+WORKDIR /app
+COPY --from=build /app/package.json /app/package-lock.json ./
+RUN npm ci --omit=dev
+COPY --from=build /app/dist dist
+COPY --from=build /app/server.prod.js server.prod.js
+COPY --from=build /app/public public
 
-EXPOSE 80
+EXPOSE 3000
+CMD ["node", "server.prod.js"]

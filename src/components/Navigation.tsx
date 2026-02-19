@@ -1,4 +1,4 @@
-import { Link, matchRoute, useLocation, useRouter } from "wouter"
+import { Link } from "@tanstack/react-router"
 
 import "./Navigation.css"
 
@@ -15,21 +15,18 @@ export function Navigation() {
     )
 }
 
-
 export interface NavigationItemProps {
     title: string
     to: string
 }
 
 export function NavigationItem({ title, to }: NavigationItemProps) {
-    const [location] = useLocation()
-    const { parser} = useRouter()
-    const [isMatch] = matchRoute(parser, to, location, true)
     return (
         <Link
             to={to}
             className="navigation-item"
-            data-active={isMatch || undefined}
+            activeProps={{ "data-active": "" }}
+            activeOptions={{ includeSearch: false, exact: false }}
         >
             {title}
         </Link>
