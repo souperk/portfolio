@@ -1,7 +1,9 @@
-import "@fontsource/roboto"
-import "@fontsource/roboto/500.css"
-import "@fontsource/roboto/700.css"
-import "@fontsource/roboto-mono"
+import "@fontsource/inter"
+import "@fontsource/inter/500.css"
+import "@fontsource/inter/600.css"
+import "@fontsource/inter/700.css"
+import "@fontsource/jetbrains-mono"
+import "@fontsource/jetbrains-mono/500.css"
 
 import {
   createRootRoute,

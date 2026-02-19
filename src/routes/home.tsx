@@ -13,11 +13,11 @@ function HomePage() {
   return (
     <div className="home-page">
       <Introduction />
-      <h2>Projects</h2>
+      <h2 className="gradient-text">Projects</h2>
       <ProjectGrid featuredOnly />
-      <h2>Experience</h2>
+      <h2 className="gradient-text">Experience</h2>
       <ExperienceList />
-      <h2>Education</h2>
+      <h2 className="gradient-text">Education</h2>
       <EducationList />
     </div>
   )

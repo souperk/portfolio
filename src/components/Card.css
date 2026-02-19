@@ -1,30 +1,52 @@
-
-
 .card {
+    position: relative;
     background-color: var(--color-surface);
 
-    border-radius: 20px;
+    border-radius: 16px;
     border: 1px solid var(--color-divider);
 
     display: flex;
     flex-direction: column;
+
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: 17px;
+    background: var(--gradient-border);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card:hover {
+    border-color: transparent;
+    box-shadow: var(--shadow-glow);
 }
 
 .card__header {
-    padding: 0.5rem 1rem;
+    padding: var(--space-4) var(--space-5);
     border-bottom: 1px solid var(--color-divider);
 }
 
 .card__content {
-    padding: 0.5rem 1rem;
+    padding: var(--space-4) var(--space-5);
 }
 
 @media (min-width: 1200px) {
     .card__header {
-        padding: 1rem 2rem;
+        padding: var(--space-5) var(--space-6);
     }
 
     .card__content {
-        padding: 1rem 2rem;
+        padding: var(--space-5) var(--space-6);
     }
 }

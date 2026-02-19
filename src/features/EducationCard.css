@@ -1,4 +1,3 @@
-
 .education-card__header {
     display: grid;
     grid-template-columns: 1fr;
@@ -20,8 +19,8 @@
 
 .education-card__title {
     grid-area: title;
-    font-size: 1.6rem;
-    color: var(--color-primary);
+    font-size: 1.25rem;
+    color: var(--color-primary-400);
 }
 
 .education-card__institution {
@@ -31,7 +30,7 @@
 .education-card__duration {
     grid-area: duration;
     font-size: 1.2rem;
-    font-family: "Roboto Mono", monospace;
+    font-family: var(--font-monospace);
 }
 
 @media (min-width: 800px) {

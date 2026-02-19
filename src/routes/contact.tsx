@@ -15,7 +15,7 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   return (
     <div className="contact-page">
-      <h1>Get in Touch</h1>
+      <h1 className="gradient-text">Get in Touch</h1>
       <p className="contact-page__intro">
         Interested in working together or have a question? Feel free to
         reach out through any of the channels below.

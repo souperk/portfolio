@@ -5,20 +5,23 @@
 }
 
 .project-card__title {
-    color: var(--color-primary);
+    color: var(--color-primary-400);
     flex: 1;
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
 .project-card__links > a {
-    font-size: 2rem;
-    color: var(--color-text);
+    font-size: 1.25rem;
+    color: var(--color-text-secondary);
+    transition: color 0.2s ease;
 }
 
-.project-card__title {
-    font-size: 1.6rem;
+.project-card__links > a:hover {
+    color: var(--color-primary-400);
 }
 
 .project-card__duration {
-    font-size: 0.8rem;
-    font-family: "Roboto Mono", ui-monospace;
+    font-size: 0.8125rem;
+    font-family: var(--font-monospace);
 }

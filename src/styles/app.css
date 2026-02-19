@@ -1,30 +1,108 @@
 :root {
-    --color-body: #121212;
-    --color-surface: black;
-    --color-divider: rgba(255, 255, 255, 0.12);
+    /* Backgrounds */
+    --color-body: #0C0A14;
+    --color-surface: #161224;
+    --color-surface-raised: #1E1832;
+
+    /* Borders & Dividers */
+    --color-divider: rgba(255, 255, 255, 0.10);
+
+    /* Text */
     --color-text: rgba(255, 255, 255, 0.92);
-    --color-text-secondary: rgba(255, 255, 255, 0.60);
-    --color-primary-overlay: rgba(223, 0, 255, 0.12);
-    --color-overlay: rgba(255, 255, 255, 0.3);
-    --color-primary-100: #F5B3FF;
-    --color-primary-200: #Ef80FF;
-    --color-primary-400: #DF00FF;
-    --color-primary: #DF00FF;
-    --font-default: Roboto, sans-serif;
-    --font-monospace: "Roboto Mono", ui-monospace;
+    --color-text-secondary: rgba(255, 255, 255, 0.58);
 
-    font-family: Roboto, sans-serif;
-    line-height: 1.5;
+    /* Primary Purple */
+    --color-primary-100: #E8DAFB;
+    --color-primary-200: #C4A1F0;
+    --color-primary-400: #9B5DE5;
+    --color-primary: #7C3AED;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #7C3AED 0%, #4338CA 100%);
+    --gradient-text: linear-gradient(135deg, #A78BFA 0%, #818CF8 100%);
+    --gradient-border: linear-gradient(135deg, #7C3AED 0%, #4338CA 100%);
+    --gradient-subtle: linear-gradient(135deg, rgba(124, 58, 237, 0.08) 0%, rgba(67, 56, 202, 0.08) 100%);
+
+    /* Overlays */
+    --color-primary-overlay: rgba(124, 58, 237, 0.12);
+    --color-overlay: rgba(0, 0, 0, 0.50);
+    --color-hero-glow: rgba(124, 58, 237, 0.15);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 4px 16px rgba(124, 58, 237, 0.20);
+
+    /* Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-8: 3rem;
+    --space-10: 4rem;
+    --space-12: 5rem;
+
+    /* Typography */
+    --font-default: "Inter", sans-serif;
+    --font-monospace: "JetBrains Mono", "Roboto Mono", ui-monospace, monospace;
+
+    /* Layout */
+    --max-width: 1200px;
+    --reading-width: 70ch;
+
+    /* Base styles */
+    font-family: var(--font-default);
+    line-height: 1.7;
     font-weight: 400;
-
-    color-scheme: light dark;
+    color-scheme: dark light;
     color: var(--color-text);
     background-color: var(--color-body);
-
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        /* Backgrounds */
+        --color-body: #F5F3FF;
+        --color-surface: #FFFFFF;
+        --color-surface-raised: #F0ECFB;
+
+        /* Borders & Dividers */
+        --color-divider: rgba(0, 0, 0, 0.10);
+
+        /* Text */
+        --color-text: rgba(0, 0, 0, 0.87);
+        --color-text-secondary: rgba(0, 0, 0, 0.55);
+
+        /* Primary Purple */
+        --color-primary-100: #EDE9FE;
+        --color-primary-200: #C4B5FD;
+        --color-primary-400: #7C3AED;
+        --color-primary: #6D28D9;
+
+        /* Gradients */
+        --gradient-primary: linear-gradient(135deg, #7C3AED 0%, #4338CA 100%);
+        --gradient-text: linear-gradient(135deg, #6D28D9 0%, #4338CA 100%);
+        --gradient-border: linear-gradient(135deg, #7C3AED 0%, #4338CA 100%);
+        --gradient-subtle: linear-gradient(135deg, rgba(124, 58, 237, 0.05) 0%, rgba(67, 56, 202, 0.05) 100%);
+
+        /* Overlays */
+        --color-primary-overlay: rgba(109, 40, 217, 0.08);
+        --color-overlay: rgba(0, 0, 0, 0.30);
+        --color-hero-glow: rgba(124, 58, 237, 0.08);
+
+        /* Shadows */
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+        --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.10);
+        --shadow-glow: 0 4px 16px rgba(124, 58, 237, 0.10);
+    }
 }
 
 body {
@@ -50,8 +128,17 @@ a:hover {
 }
 
 h1 {
-    font-size: 3.2em;
-    line-height: 1.1;
+    font-size: 2rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    font-weight: 600;
 }
 
 button {
@@ -61,53 +148,69 @@ button {
     font-size: 1em;
     font-weight: 500;
     font-family: inherit;
-    background-color: #1a1a1a;
+    background-color: var(--color-surface);
     cursor: pointer;
     transition: border-color 0.25s;
 }
 
 button:hover {
-    border-color: #646cff;
+    border-color: var(--color-primary);
 }
 
 button:focus,
 button:focus-visible {
-    outline: 4px auto -webkit-focus-ring-color;
+    outline: 2px solid var(--color-primary-400);
+    outline-offset: 2px;
 }
 
-@media (prefers-color-scheme: light) {
-    :root {
-        --color-body: #F0F0F0;
-        --color-surface: white;
-        --color-divider: rgba(0, 0, 0, 0.12);
-        --color-text: rgba(0, 0, 0, 0.87);
-        --color-text-secondary: rgba(0, 0, 0, 0.60);
-        --color-primary-overlay: rgba(186, 0, 213, 0.12);
-        --color-overlay: rgba(0, 0, 0, 0.3);
-        --color-primary-100: #FAEBFC;
-        --color-primary-200: #E8AFF2;
-        --color-primary-300: #D270E5;
-        --color-primary-400: #BA00D5;
-        --color-primary: #BA00D5;
-    }
+.gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h2.gradient-text {
+    display: inline-block;
+    position: relative;
+    padding-bottom: 0.75rem;
+}
+
+h2.gradient-text::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--gradient-primary);
 }
 
 .app-container {
     display: flex;
     flex-direction: column;
     flex: 1;
-    gap: 1rem;
+    gap: var(--space-10);
 
-    padding: 0 0.5rem 0.5rem;
+    padding: 0 1rem 1rem;
 
     min-width: 320px;
-    max-width: 1200px;
+    max-width: var(--max-width);
     width: 100%;
     margin: 0 auto;
 }
 
 @media (min-width: 800px) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
     .app-container {
-        padding: 0 2rem 1rem;
+        padding: 0 2rem 2rem;
     }
 }

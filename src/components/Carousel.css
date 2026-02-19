@@ -60,7 +60,7 @@
 }
 
 .carousel-item__description {
-    font-family: "Roboto Mono", ui-monospace;
+    font-family: var(--font-monospace);
 }
 
 .carousel-modal {
