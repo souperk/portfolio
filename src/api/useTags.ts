@@ -5,6 +5,7 @@ const Tags: Tag[] = [
     { slug: "cpp", title: "C++", icon: "/icons/logo-cpp.png" },
     { slug: "python", title: "Python", icon: "/icons/logo-python.png" },
     { slug: "flask", title: "Flask", icon: "/icons/logo-python.png" },
+    { slug: "fastapi", title: "FastAPI", icon: "/icons/logo-python.png" },
     { slug: "sqlalchemy", title: "SQLAlchemy", icon: "/icons/logo-python.png" },
     { slug: "celery", title: "Celery", icon: "/icons/logo-python.png" },
     { slug: "django", title: "Django", icon: "/icons/logo-python.png" },

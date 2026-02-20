@@ -43,6 +43,16 @@
     color: var(--color-primary-400);
 }
 
+.footer-link-icon {
+    color: var(--color-text-secondary);
+    font-size: 1.25rem;
+    transition: color 0.2s ease;
+}
+
+.footer-link-icon:hover {
+    color: var(--color-primary-400);
+}
+
 @media (min-width: 800px) {
     .footer {
         padding: var(--space-6) var(--space-6);
