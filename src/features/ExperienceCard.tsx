@@ -24,16 +24,10 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
                 <div className="experience-card__period">
                     {experience.start} - {experience.end}
                 </div>
-                <div className="experience-card__details">
-                    <div className="experience-card__duration">
-                        {experience.duration}
-                    </div>
-                    <div className="experience-card__location">
-                        {experience.location}
-                    </div>
-                    <div className="experience-card__job-type">
-                        {experience.jobType}
-                    </div>
+                <div className="experience-card__meta">
+                    <span>{experience.duration}</span>
+                    <span>{experience.location}</span>
+                    <span>{experience.jobType}</span>
                 </div>
             </CardContent>
             {experience.description && (
