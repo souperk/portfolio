@@ -133,7 +133,8 @@
 }
 
 .cta-button--outline:hover {
-    background: rgba(255, 255, 255, 0.12);
+    background: #FFFFFF;
+    color: #4338CA;
     border-color: #FFFFFF;
 }
 

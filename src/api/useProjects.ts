@@ -192,15 +192,6 @@ export const Projects: Project[] = [
         isFeatured: true,
     },
     {
-        slug: "souperk-portfolio", title: "Portfolio", description: "This portfolio website.",
-        duration: "Oct 2024",
-        githubUrl: "https://github.com/souperk/portfolio",
-        tags: ["react", "vite"],
-        screenshots: [],
-        features: [],
-        isFeatured: false,
-    },
-    {
         slug: "tensorflow-demand-driven-execution",
         title: "TensorFlow: Demand-Driven Execution",
         description: `

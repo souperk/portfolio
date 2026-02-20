@@ -27,15 +27,17 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   return (
     <div className="contact-page">
-      <h1 className="gradient-text">Get in Touch</h1>
-      <p className="contact-page__intro">
-        Interested in working together or have a question? Feel free to
-        reach out through any of the channels below.
-      </p>
-      <p className="contact-page__availability">
-        Not actively looking, but always open to interesting conversations.
-        I typically respond within 1–2 business days.
-      </p>
+      <div className="contact-page__left">
+        <h1 className="gradient-text">Get in Touch</h1>
+        <p className="contact-page__intro">
+          Interested in working together or have a question? Feel free to
+          reach out through any of the channels below.
+        </p>
+        <p className="contact-page__availability">
+          Not actively looking, but always open to interesting conversations.
+          I typically respond within 1–2 business days.
+        </p>
+      </div>
       <div className="contact-page__info">
         <h2>Contact Details</h2>
         <a

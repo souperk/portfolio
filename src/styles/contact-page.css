@@ -83,15 +83,4 @@
         gap: 3rem;
         align-items: start;
     }
-
-    .contact-page > h1,
-    .contact-page > .contact-page__intro,
-    .contact-page > .contact-page__availability {
-        grid-column: 1;
-    }
-
-    .contact-page__info {
-        grid-column: 2;
-        grid-row: 1 / -1;
-    }
 }
