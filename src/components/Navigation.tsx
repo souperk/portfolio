@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faHouse, faFolderOpen, faFileLines, faEnvelope } from "@fortawesome/free-solid-svg-icons"
 import type { IconDefinition } from "@fortawesome/fontawesome-svg-core"
 
-import avatarImage from "/avatar.png"
+import avatarImage from "/avatar.webp"
 
 import "./Navigation.css"
 

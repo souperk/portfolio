@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faGithub } from "@fortawesome/free-brands-svg-icons"
 
-import { useProject } from "~/api/useProjects.ts"
+import { Projects, useProject } from "~/api/useProjects.ts"
 import { Carousel, CarouselItem } from "~/components/Carousel.tsx"
 import { TagGroup } from "~/components/TagGroup.tsx"
 import { TagBySlug } from "~/features/TagBySlug.tsx"
@@ -11,6 +11,21 @@ import "~/styles/project-page.css"
 
 export const Route = createFileRoute("/projects/$slug")({
   component: ProjectPage,
+  head: ({ params }) => {
+    const project = Projects.find((p) => p.slug === params.slug)
+    const title = project
+      ? `${project.title} — Kostas Alexopoulos`
+      : "Project — Kostas Alexopoulos"
+    const description = project?.description?.trim() ?? ""
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { name: "og:title", content: title },
+        { name: "og:description", content: description },
+      ],
+    }
+  },
 })
 
 function ProjectPage() {
@@ -31,6 +46,8 @@ function ProjectPage() {
               className="project-page__link"
               href={project.githubUrl}
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View source on GitHub"
             >
               <FontAwesomeIcon icon={faGithub} />
             </a>

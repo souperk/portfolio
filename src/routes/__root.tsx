@@ -21,6 +21,16 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1.0" },
+      { title: "Kostas Alexopoulos — Senior Software Engineer" },
+      {
+        name: "description",
+        content:
+          "Senior Software Engineer with 8+ years of experience building enterprise systems with Python, Kotlin, and TypeScript.",
+      },
+      { name: "og:site_name", content: "Kostas Alexopoulos" },
+      { name: "og:type", content: "website" },
+      { name: "og:image", content: "/avatar.webp" },
+      { name: "twitter:card", content: "summary" },
     ],
     links: [
       { rel: "icon", href: "/favicon.ico" },
@@ -35,10 +45,13 @@ export const Route = createRootRoute({
 function RootComponent() {
   return (
     <RootDocument>
+      <a href="#main-content" className="skip-to-content">
+        Skip to content
+      </a>
       <Navigation />
-      <div className="app-container">
+      <main id="main-content" className="app-container">
         <Outlet />
-      </div>
+      </main>
       <Footer />
     </RootDocument>
   )
@@ -47,10 +60,13 @@ function RootComponent() {
 function NotFoundComponent() {
   return (
     <RootDocument>
+      <a href="#main-content" className="skip-to-content">
+        Skip to content
+      </a>
       <Navigation />
-      <div className="app-container">
+      <main id="main-content" className="app-container">
         <div>Page Not Found</div>
-      </div>
+      </main>
       <Footer />
     </RootDocument>
   )

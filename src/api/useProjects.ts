@@ -1,6 +1,6 @@
 import { Project } from "./Project.ts"
 
-const Projects: Project[] = [
+export const Projects: Project[] = [
     {
         slug: "loryth", title: "Loryth",
         tags: ["python", "flask", "react", "chakra-ui", "postgresql",],
@@ -32,7 +32,7 @@ const Projects: Project[] = [
                 `,
                 screenshots: [
                     { title: "Drive (grid)", src: "/screenshots/loryth-drive-grid.png", },
-                    { title: "Drive (list)", src: "/screenshots/loryth-drive-grid.png", },
+                    { title: "Drive (list)", src: "/screenshots/loryth-drive-list.png", },
                 ]
             },
             {

@@ -26,7 +26,12 @@ export function ProjectCard({ project }: ProjectCardProps) {
                     </div>
                     <div className="project-card__links">
                         {project.githubUrl && (
-                            <a href={project.githubUrl}>
+                            <a
+                                href={project.githubUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View source on GitHub"
+                            >
                                 <FontAwesomeIcon icon={faGithub}/>
                             </a>
                         )}
@@ -38,13 +43,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
                     </div>
                 )}
             </CardContent>
+            <CardContent className="project-card__description">
+                {project.description}
+            </CardContent>
             <CardContent className="project-card__tags">
                 <TagGroup>
                     {project.tags.map((tag) => <TagBySlug key={tag} slug={tag}/>)}
                 </TagGroup>
-            </CardContent>
-            <CardContent className="project-card__description">
-                {project.description}
             </CardContent>
         </Card>
     )

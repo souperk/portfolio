@@ -42,7 +42,7 @@ const Experiences: Experience[] = [
         jobType: "Full-time",
         description: "",
         responsibilities: [
-            "Participated in operations rotation, responding to incidents promptly and effectively.",
+            "Responded to production incidents as on-call engineer, maintaining service reliability across the operations rotation.",
             "Modernized the web development stack using React and Chakra UI.",
             "Researched the applications of Multi-Armed Bandit (MAB) scheduling for black-box fuzzing.",
             "Took ownership of the job scheduling component, utilizing Python, Celery, and RabbitMQ.",
@@ -70,9 +70,9 @@ const Experiences: Experience[] = [
         jobType: "Full-time",
         description: "",
         responsibilities: [
-            "Designed and implemented authentication service integrations (Python, Django).",
-            "Developed and implemented service health monitoring solutions using Python and Prometheus.",
-            "Ensured compliance with regional online betting regulations.",
+            "Integrated authentication services across regional iGaming platforms using Python and Django, reducing partner onboarding time.",
+            "Built real-time service health monitoring with Python and Prometheus, providing observability across distributed microservices.",
+            "Implemented UKGC and MGA regulatory compliance controls, reducing compliance risk for regional online betting operations.",
         ],
         tags: ["python", "django", "postgresql"],
     },

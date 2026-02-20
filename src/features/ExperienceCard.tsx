@@ -13,7 +13,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
         <Card className="experience-card">
             <CardContent className="experience-card__header">
                 {experience.companyLogo && (
-                    <img className="experience-card__logo" src={experience.companyLogo} alt="company logo"/>
+                    <img className="experience-card__logo" src={experience.companyLogo} alt={experience.company + " logo"}/>
                 )}
                 <div className="experience-card__position">
                     {experience.position}
@@ -36,11 +36,6 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
                     </div>
                 </div>
             </CardContent>
-            {experience.tags && (
-                <CardContent className="experience-card__tags">
-                    {experience.tags.map(tag => <TagBySlug key={tag} slug={tag}/>)}
-                </CardContent>
-            )}
             {experience.description && (
                 <CardContent className="experience-card__description">
                     {experience.description}
@@ -48,12 +43,17 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
             )}
             {experience.responsibilities && (
                 <CardContent className="experience-card__responsibilities">
-                    <h3>Responsibilities</h3>
+                    <h3>Key Achievements</h3>
                     <ul>
                         {experience.responsibilities.map((item, idx) => (
                             <li key={idx}>{item}</li>
                         ))}
                     </ul>
+                </CardContent>
+            )}
+            {experience.tags && (
+                <CardContent className="experience-card__tags">
+                    {experience.tags.map(tag => <TagBySlug key={tag} slug={tag}/>)}
                 </CardContent>
             )}
         </Card>

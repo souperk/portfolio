@@ -6,6 +6,18 @@ import { ProjectGrid } from "~/features/ProjectGrid.tsx"
 
 export const Route = createFileRoute("/resume")({
   component: ResumePage,
+  head: () => ({
+    meta: [
+      { title: "Resume — Kostas Alexopoulos" },
+      {
+        name: "description",
+        content:
+          "Professional experience, education, and projects of Kostas Alexopoulos — Senior Software Engineer.",
+      },
+      { name: "og:title", content: "Resume — Kostas Alexopoulos" },
+      { name: "og:description", content: "Professional experience, education, and projects of Kostas Alexopoulos." },
+    ],
+  }),
 })
 
 function ResumePage() {
