@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Link, useRouterState } from "@tanstack/react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faHouse, faFolderOpen, faFileLines, faEnvelope } from "@fortawesome/free-solid-svg-icons"
+import { faHouse, faFolderOpen, faPenToSquare, faFileLines, faEnvelope } from "@fortawesome/free-solid-svg-icons"
 import type { IconDefinition } from "@fortawesome/fontawesome-svg-core"
 
 import avatarImage from "/avatar.webp"
@@ -11,6 +11,7 @@ import "./Navigation.css"
 const navItems: { title: string; to: string; icon: IconDefinition }[] = [
     { title: "Home", to: "/home", icon: faHouse },
     { title: "Projects", to: "/projects", icon: faFolderOpen },
+    { title: "Blog", to: "/blog", icon: faPenToSquare },
     { title: "Resume", to: "/resume", icon: faFileLines },
     { title: "Contact", to: "/contact", icon: faEnvelope },
 ]

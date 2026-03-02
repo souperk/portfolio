@@ -1,0 +1,31 @@
+.recent-posts__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+}
+
+.recent-posts__card-title {
+    color: var(--color-primary-400);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.recent-posts__card-meta {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 0.8125rem;
+    font-family: var(--font-monospace);
+    color: var(--color-text-secondary);
+}
+
+.recent-posts__separator {
+    font-weight: 700;
+}
+
+@media (min-width: 800px) {
+    .recent-posts__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

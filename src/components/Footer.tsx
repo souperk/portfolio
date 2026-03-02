@@ -12,6 +12,7 @@ export function Footer() {
                 <nav className="footer-links">
                     <Link to="/home">Home</Link>
                     <Link to="/projects">Projects</Link>
+                    <Link to="/blog">Blog</Link>
                     <Link to="/resume">Resume</Link>
                     <Link to="/contact">Contact</Link>
                 </nav>

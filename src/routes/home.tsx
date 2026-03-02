@@ -1,12 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router"
 
+import { fetchBlogPosts } from "~/api/useBlogPosts.ts"
 import { EducationList } from "~/features/EducationList.tsx"
 import { ExperienceList } from "~/features/ExperienceList.tsx"
 import { Introduction } from "~/features/Introduction.tsx"
 import { ProjectGrid } from "~/features/ProjectGrid.tsx"
+import { RecentPosts } from "~/features/RecentPosts.tsx"
 
 export const Route = createFileRoute("/home")({
   component: HomePage,
+  loader: async () => {
+    const posts = await fetchBlogPosts()
+    return { recentPosts: posts.slice(0, 3) }
+  },
   head: () => ({
     meta: [
       { title: "Kostas Alexopoulos — Senior Software Engineer" },
@@ -22,6 +28,8 @@ export const Route = createFileRoute("/home")({
 })
 
 function HomePage() {
+  const { recentPosts } = Route.useLoaderData()
+
   return (
     <div className="home-page">
       <Introduction />
@@ -29,6 +37,11 @@ function HomePage() {
       <ProjectGrid featuredOnly />
       <Link to="/projects" className="view-all-link">
         View All Projects &rarr;
+      </Link>
+      <h2 className="gradient-text">Recent Posts</h2>
+      <RecentPosts posts={recentPosts} />
+      <Link to="/blog" className="view-all-link">
+        View All Posts &rarr;
       </Link>
       <h2 className="gradient-text">Experience</h2>
       <ExperienceList />
