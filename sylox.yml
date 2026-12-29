@@ -11,23 +11,23 @@ ide:
   name: webstorm
 
 rules:
-  - name: lint
-    category: lint
-    command: npm run lint
-    description: Run ESLint
-    timeout_seconds: 300
+- name: lint
+  category: lint
+  command: npm run lint
+  description: Run ESLint
+  timeout_seconds: 300
 
-  - name: typecheck
-    category: lint
-    command: npx tsc --noEmit
-    description: Run TypeScript type checker
-    timeout_seconds: 300
+- name: typecheck
+  category: lint
+  command: npx tsc --noEmit
+  description: Run TypeScript type checker
+  timeout_seconds: 300
 
-  - name: build
-    category: build
-    command: npm run build
-    description: Build production bundle
-    timeout_seconds: 600
+- name: build
+  category: build
+  command: npm run build
+  description: Build production bundle
+  timeout_seconds: 600
 
 stack:
   compose_file: docker-compose.yml
